@@ -4,16 +4,16 @@ Interactive Streamlit dashboard for exploring global education, health, technolo
 
 ## Live app
 
-After deploying on [Streamlit Community Cloud](https://share.streamlit.io):
+Deploy on [Streamlit Community Cloud](https://share.streamlit.io):
 
 | Setting | Value |
 |--------|--------|
-| Repository | `sumitbharaj2462-hub/global-education-dashboard` |
+| Repository | `sumitbharaj2462-hub/Global_Human_Development007` |
 | Main file | `streamlit_dashboard/app.py` |
 | Branch | `main` |
 
 **One-click deploy:**  
-https://share.streamlit.io/deploy?repository=sumitbharaj2462-hub/global-education-dashboard&branch=main&mainModule=streamlit_dashboard/app.py&subdomain=global-education-dashboard
+https://share.streamlit.io/deploy?repository=sumitbharaj2462-hub/Global_Human_Development007&branch=main&mainModule=streamlit_dashboard/app.py&subdomain=global-human-development007
 
 ## Run locally
 
